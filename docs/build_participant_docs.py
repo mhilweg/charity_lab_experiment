@@ -382,7 +382,7 @@ PAGES = [
          who="All participants", instr=False, blocks=[
         ('p', "Thank you for participating in our experiment! We greatly appreciate your time and effort."),
         ('p', "The experiment is now concluded. Your payment will be processed once the overall experiment is finished, which will occur within this or the next week. You are free to leave now."),
-        ('p', "If you have any questions or concerns, please feel free to reach out to us at paul.hild@hu-berlin.de."),
+        ('p', "If you have any questions or concerns, please feel free to reach out to us at michael.hilweg-waldeck@uni-wuerzburg.de."),
         ('p', "**Thank you once again, and we hope you have a wonderful day!**"),
     ]),
 ]
